@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Screen</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #9e839b;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: rgb(253, 251, 253);
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            text-align: left;
+        }
+        .dropdown {
+            display: block;
+            margin: 10px auto;
+            width: 100%;
+            color: #1c3a20;
+        }
+        .button {
+            display: inline-block;
+            margin: 10px 5px;
+            padding: 10px 15px;
+            background: #316147;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .button:hover {
+            background: #294d38;
+        }
+        .button-cancel {
+            background: #385343;
+        }
+        .button-cancel:hover {
+            background: #27492e;
+        }
+        .line {
+            margin: 20px 0;
+            border-top: 4px solid #141010;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Our Menu</h1>
+
+    <h2>Dish Name:</h2>
+    <h3>Description:</h3>
+    <h3>Select Course:</h3>
+    <select class="dropdown">
+        <option>Select here</option>
+        <option>Breakfast</option>
+        <option>Starter/Appetizers</option>
+        <option>Mains</option>
+        <option>Desserts</option>
+    </select>
+
+    <h2>Prices:</h2>
+    <button class="button">Add</button>
+
+    <div class="line"></div>
+
+    <h2>Existing Items:</h2>
+    <h3>Dish Name:</h3>
+    <button class="button">Remove</button>
+    <h3>dish Name:</h3>
+    <button class="button">Remove</button>
+    <h4>save of cancel option</h4>
+    <button class="button">Save</button>
+    <button class="button button-cancel">Cancel</button>
+</div>
+
+</body>
+</html>
